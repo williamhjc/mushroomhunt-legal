@@ -2,45 +2,40 @@
 title: Privacy Policy — Mushroom Hunt
 ---
 
+_Last updated: December 21, 2026_
 
-_Last updated: December 2026_
+Mushroom Hunt is an iPhone game made by houjinchen. This policy explains how the game, Apple's optional services, and its advertising provider handle information.
 
+## Local and iCloud saves
 
-Mushroom Hunt ("the game") is made by houjinchen. This policy explains what information the game uses and why.
+You can play with a save stored on your device. The game does not require a separate game account. Progress, settings, and unfinished trips are stored on your device.
 
-## Information we collect
+When iCloud is available to the game, it uses Apple's private CloudKit database for your current save and previous backup. The save includes your progress and settings so you can restore them on another supported device using the same Apple Account. The game uses an iCloud account identifier to keep saves for different accounts separate. We do not receive your Apple Account email or password. We do not use your save for advertising.
 
-**We do not collect personal information.** The game has no accounts, no sign-in, no chat and no in-app purchases.
+You can disable the game's iCloud access in iPhone Settings and continue with local saves. Removing the app removes its local saves. To manage the cloud copy, use Apple's iCloud storage controls. Removing the app by itself does not remove data stored in iCloud. [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) explains Apple's handling of iCloud data.
 
-- **Game progress** (coins, collection, settings) is stored only on your device. It is not sent to us. Deleting the game deletes this data.
+## Game Center
 
-## Advertising
+If you use Game Center, Mushroom Hunt sends eligible scores to Apple's leaderboards. Apple manages your Game Center profile and can display your nickname, avatar, and scores to other players. You can manage Game Center access and privacy in iPhone Settings. Playing the main game does not require Game Center. [Game Center & Privacy](https://www.apple.com/legal/privacy/data/en/game-center/) explains what Apple collects and shares.
 
-The game offers optional rewarded video ads: an ad plays only when you tap a button to watch one in exchange for an in-game reward. Ads are provided by **Google AdMob**.
+## Optional advertising
 
-To show and measure ads, Google may collect and process:
+You can choose to watch a Google AdMob video for an in-game reward. The game is playable without videos. Google may process information to operate, measure, and improve ads, including app and device information, IP-derived approximate location, device and advertising identifiers, interactions with the game or ads, and crash or performance information. Access to Apple's advertising identifier (IDFA) requires your permission through iOS.
 
-- device and app information (device model, OS version, app version, language, approximate location derived from IP address);
-- advertising identifiers (Apple's IDFA, **only if you allow tracking** in the iOS prompt) and ad interaction data.
+The regional consent form appears when required. The game may request iOS tracking permission after you return from your first foraging trip or when you first choose a video, whichever happens first. You can decline tracking and keep playing. Ad availability depends on your choices, region, and network. You can manage tracking in **iPhone Settings → Privacy & Security → Tracking**. In the game, **Settings → Privacy Choices** appears when Google requires a way to review or change consent.
 
-Google's use of this data is described in its policies:
-- How Google uses data from apps that use its services: https://policies.google.com/technologies/partner-sites
-- Google Privacy Policy: https://policies.google.com/privacy
+Read [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites) and the [Google Privacy Policy](https://policies.google.com/privacy) for details.
 
-### Your choices
+## Diagnostics, clock checks, and support
 
-- **App Tracking Transparency:** when the game first starts, iOS asks whether the game may track you. If you choose "Ask App Not to Track", ads are still available but are not personalized using your IDFA. You can change this anytime in iOS Settings → Privacy & Security → Tracking.
-- **Consent (EEA, UK, Switzerland and other regions where required):** a consent form from Google lets you choose how your data is used for ads. You can change your choice anytime under **Settings → Privacy Choices** in the game.
-- You never have to watch an ad to play the game.
+If you choose to share diagnostics with Apple, Apple may provide crash reports so we can fix problems. The game also checks the time for companion trips using a Tencent Cloud storage endpoint. The request does not send your save or game identifiers, but the hosting provider receives the network details needed to serve the request, such as your IP address.
+
+If you contact us, we use your email address and the information you send to answer and resolve your request. You can contact us about access, correction, or deletion of the information you shared. Apple and Google provide their own controls for information they manage.
 
 ## Children
 
-The game is not directed at children under 13, and we do not knowingly collect personal information from children.
+Mushroom Hunt is not directed at children under 13. If you believe a child has sent us personal information, contact us so we can address the request.
 
-## Changes
+## Changes and contact
 
-We may update this policy. Changes will be posted on this page with a new "Last updated" date.
-
-## Contact
-
-Questions about this policy: 954042609qq@gmail.com
+We will post updates to this policy here. For privacy and support questions, email [954042609qq@gmail.com](mailto:954042609qq@gmail.com).
